@@ -1,0 +1,28 @@
+# Never commit secrets or credentials
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+credentials
+*.csv
+.aws/
+*accessKeys*
+
+# Terraform / IaC state (later phases)
+*.tfstate
+*.tfstate.*
+.terraform/
+cdk.out/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
