@@ -6,6 +6,9 @@
 ![Status](https://img.shields.io/badge/Day-1%20of%2090-orange)
 ![Phase](https://img.shields.io/badge/Phase-1%20Foundations-blue)
 ![AWS](https://img.shields.io/badge/AWS-Cloud-FF9900?logo=amazonaws&logoColor=white)
+[![Deploy site](https://github.com/bilal-991/aws-devops-90-days/actions/workflows/deploy-site.yml/badge.svg)](https://github.com/bilal-991/aws-devops-90-days/actions/workflows/deploy-site.yml)
+
+## 📖 Read it as a website: **[bilal-991.github.io/aws-devops-90-days](https://bilal-991.github.io/aws-devops-90-days/)**
 
 ---
 
@@ -34,7 +37,7 @@ I'm training to work as a **Cloud / DevOps Engineer**. This repo is my proof of 
 
 | Day | Topic | Lesson | Status |
 |-----|-------|--------|--------|
-| 01 | What cloud computing is, plus a secure AWS account setup | [day-01](./day-01-cloud-foundations/) | 🟡 In progress |
+| 01 | What cloud computing is, plus a secure AWS account setup | [day-01](./docs/day-01/) | 🟡 In progress |
 | 02 | Linux basics: filesystem, permissions, users | — | ⬜ |
 | 03 | Linux processes, services, packages, cron | — | ⬜ |
 | 04 | Networking: IP, CIDR, DNS, HTTP, ports, SSH | — | ⬜ |
@@ -51,6 +54,21 @@ I'm training to work as a **Cloud / DevOps Engineer**. This repo is my proof of 
 - [ ] Solutions Architect – Associate passed
 - [ ] 80%+ on three DevOps Pro practice exams in a row
 - [ ] DevOps Engineer – Professional passed
+
+## How this repo is built
+
+The lessons are Markdown files in [`docs/`](./docs). On every push to `main`, a **GitHub Actions** pipeline ([`deploy-site.yml`](./.github/workflows/deploy-site.yml)) builds them into a website with **MkDocs Material**, fails the build on broken links, and deploys it to **GitHub Pages**.
+
+```
+git push → GitHub Actions → mkdocs build --strict → GitHub Pages
+```
+
+Run it locally:
+
+```bash
+pip install -r requirements.txt
+mkdocs serve
+```
 
 ## Rules I follow
 

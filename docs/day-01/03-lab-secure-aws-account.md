@@ -1,6 +1,8 @@
 # Lab 1: Create and Secure Your AWS Account
 
-> ⏱ 60 minutes · 🛠 Hands-on · Day 1
+!!! info ""
+
+    60 minutes · 🛠 Hands-on · Day 1
 
 ---
 
@@ -8,7 +10,9 @@
 
 Here's something that happens to beginners every single week:
 
-> Someone creates an AWS account, uses the root login for everything, skips MFA, and later pastes an access key into a public GitHub repo. Within hours, automated bots find the key and launch dozens of servers to mine cryptocurrency. The owner wakes up to a bill of several thousand dollars.
+!!! danger "A true story"
+
+    Someone creates an AWS account, uses the root login for everything, skips MFA, and later pastes an access key into a public GitHub repo. Within hours, automated bots find the key and launch dozens of servers to mine cryptocurrency. The owner wakes up to a bill of several thousand dollars.
 
 Bots scan GitHub for AWS keys **constantly**. This is not a rare story.
 
@@ -47,7 +51,9 @@ AWS changed its free tier in July 2025. New accounts now choose between:
 
 **👉 Pick the Free plan if it's offered.** It's the safest choice while you learn. You can upgrade later when a lab needs a service that the free plan doesn't include.
 
-> ⚠️ AWS updates these offers from time to time. Read the screen carefully at sign-up and go with whatever option protects you from charges.
+!!! warning ""
+
+    AWS updates these offers from time to time. Read the screen carefully at sign-up and go with whatever option protects you from charges.
 
 9. Choose **Basic support (free)**.
 10. Click **Complete sign up**. Account activation can take a few minutes up to a few hours.
@@ -58,11 +64,15 @@ AWS changed its free tier in July 2025. New accounts now choose between:
 
 The email and password you just used belong to the **root user**.
 
-> **The root user can do *anything* in the account, including closing it and changing payment details. Nothing can restrict it.**
+!!! warning "Root has unlimited power"
+
+    **The root user can do *anything* in the account, including closing it and changing payment details. Nothing can restrict it.**
 
 That's why professionals follow this rule:
 
-> 🔒 **Use the root user only for the few tasks that require it. Lock it down with MFA. Then use a separate admin user for daily work.**
+!!! danger "The professional rule"
+
+    **Use the root user only for the few tasks that require it. Lock it down with MFA. Then use a separate admin user for daily work.**
 
 Tasks that *require* root are rare: changing account settings, closing the account, and a few billing tasks. That's about it.
 
@@ -82,7 +92,9 @@ Tasks that *require* root are rare: changing account settings, closing the accou
 
 ✅ **Check:** sign out and sign back in. AWS should ask for an MFA code after your password.
 
-> 💡 Save the QR code or secret key somewhere safe and offline. If you lose your phone without a backup, recovering a root account is slow and painful.
+!!! tip ""
+
+    Save the QR code or secret key somewhere safe and offline. If you lose your phone without a backup, recovering a root account is slow and painful.
 
 ---
 
@@ -194,7 +206,9 @@ AWS will now email you when actual spend crosses thresholds of that $10, and whe
 
 When every box is checked, you've done what many companies fail to do on their production accounts. Seriously.
 
-> 📸 **Portfolio tip:** take screenshots of your IAM users page and Budgets page. **Before saving them, blur or crop out your 12-digit account ID and email.** Put them in a `screenshots/` folder in this day's directory.
+!!! tip "Portfolio tip"
+
+    take screenshots of your IAM users page and Budgets page. **Before saving them, blur or crop out your 12-digit account ID and email.** Put them in a `screenshots/` folder in this day's directory.
 
 ---
 

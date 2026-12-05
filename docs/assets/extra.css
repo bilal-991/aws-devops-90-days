@@ -1,0 +1,53 @@
+/* AWS-inspired palette: deep navy header, orange accents */
+:root {
+  --md-primary-fg-color: #232f3e;
+  --md-primary-fg-color--light: #37475a;
+  --md-primary-fg-color--dark: #161e2d;
+  --md-accent-fg-color: #ff9900;
+  --hero-from: #232f3e;
+  --hero-to: #37475a;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #161e2d;
+  --md-default-bg-color: #0f1621;
+  --md-typeset-a-color: #ffb547;
+  --hero-from: #161e2d;
+  --hero-to: #232f3e;
+}
+
+.md-typeset h1 { font-weight: 800; letter-spacing: -0.02em; }
+.md-typeset h2 { font-weight: 700; }
+
+/* Hero */
+.hero {
+  background: linear-gradient(135deg, var(--hero-from), var(--hero-to));
+  color: #fff;
+  border-radius: 14px;
+  padding: 2.2rem 2rem;
+  margin: 0 0 2rem;
+  border-bottom: 4px solid #ff9900;
+}
+.hero h1 { color: #fff; margin: 0 0 .4rem; font-size: 2.1rem; }
+.hero p { color: #d5dbe3; font-size: .95rem; margin: .2rem 0 1.2rem; max-width: 40rem; }
+.hero .md-button { color: #fff; border-color: #ff9900; }
+.hero .md-button--primary { background: #ff9900; color: #161e2d; }
+.hero .md-button--primary:hover { background: #ffb547; border-color: #ffb547; color: #161e2d; }
+
+/* Progress bar */
+.progress { background: rgba(255,255,255,.15); border-radius: 99px; height: 8px; overflow: hidden; margin-top: 1.2rem; max-width: 26rem; }
+.progress > span { display: block; height: 100%; background: #ff9900; }
+.progress-label { font-size: .7rem; color: #d5dbe3; margin-top: .35rem; }
+
+/* Cards */
+.md-typeset .grid.cards > ul > li { border-radius: 12px; transition: transform .15s ease, border-color .15s ease; }
+.md-typeset .grid.cards > ul > li:hover { transform: translateY(-2px); border-color: #ff9900; }
+
+/* Tables */
+.md-typeset table:not([class]) { border-radius: 10px; overflow: hidden; font-size: .72rem; }
+.md-typeset table:not([class]) th { background: var(--md-primary-fg-color); color: #fff; }
+
+@media screen and (max-width: 44.9375em) {
+  .hero { padding: 1.5rem 1.1rem; }
+  .hero h1 { font-size: 1.6rem; }
+}

@@ -1,6 +1,8 @@
 # Day 1 Quiz
 
-> ⏱ 15 minutes · ✅ Self-check · Day 1
+!!! info ""
+
+    15 minutes · ✅ Self-check · Day 1
 
 Answer every question **before** opening the answer. Getting one wrong is fine; that's how you find what to reread.
 Aim for **8 out of 10** or better.
@@ -13,10 +15,9 @@ Aim for **8 out of 10** or better.
 - C) Buying servers and putting them in your office
 - D) Using only free software
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B.** On-demand, over the internet, pay-as-you-go. Those three ideas are the definition.
-</details>
+    **B.** On-demand, over the internet, pay-as-you-go. Those three ideas are the definition.
 
 ---
 
@@ -26,10 +27,9 @@ Aim for **8 out of 10** or better.
 - C) PaaS
 - D) None of these
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**C) PaaS.** Examples: AWS Elastic Beanstalk or AWS Lambda. With IaaS (EC2), the team would still patch the OS.
-</details>
+    **C) PaaS.** Examples: AWS Elastic Beanstalk or AWS Lambda. With IaaS (EC2), the team would still patch the OS.
 
 ---
 
@@ -39,10 +39,9 @@ Aim for **8 out of 10** or better.
 - C) IaaS
 - D) A deployment model
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**C) IaaS.** You get a virtual machine and you manage the OS and everything on it.
-</details>
+    **C) IaaS.** You get a virtual machine and you manage the OS and everything on it.
 
 ---
 
@@ -52,10 +51,9 @@ Aim for **8 out of 10** or better.
 - C) Both equally
 - D) Nobody, it's automatic
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B) The customer.** EC2 is IaaS, so the OS is "in the cloud," which is your side. AWS patches the physical hosts and the virtualization layer underneath.
-</details>
+    **B) The customer.** EC2 is IaaS, so the OS is "in the cloud," which is your side. AWS patches the physical hosts and the virtualization layer underneath.
 
 ---
 
@@ -65,10 +63,9 @@ Aim for **8 out of 10** or better.
 - C) A caching site for CloudFront
 - D) A billing zone
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B.** A Region contains multiple AZs. C describes an edge location.
-</details>
+    **B.** A Region contains multiple AZs. C describes an edge location.
 
 ---
 
@@ -78,10 +75,9 @@ Aim for **8 out of 10** or better.
 - C) Turn on MFA
 - D) Move to a different Region every week
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B.** The golden rule: production runs in at least 2 AZs. A bigger server is still a single point of failure.
-</details>
+    **B.** The golden rule: production runs in at least 2 AZs. A bigger server is still a single point of failure.
 
 ---
 
@@ -91,10 +87,9 @@ Aim for **8 out of 10** or better.
 - C) Your MFA expired
 - D) You need to upgrade your support plan
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B.** EC2 is a regional service. Always check the Region selector in the top-right corner first.
-</details>
+    **B.** EC2 is a regional service. Always check the Region selector in the top-right corner first.
 
 ---
 
@@ -104,10 +99,9 @@ Aim for **8 out of 10** or better.
 - C) Enable MFA and use it only for tasks that require root
 - D) Share it with your team
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**C.** Lock root down with MFA and use an IAM admin user for daily work. Never create root access keys.
-</details>
+    **C.** Lock root down with MFA and use an IAM admin user for daily work. Never create root access keys.
 
 ---
 
@@ -117,10 +111,9 @@ Aim for **8 out of 10** or better.
 - C) Economies of scale
 - D) Increase speed and agility
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**B.** Up-front capital expense becomes a pay-as-you-go operating expense.
-</details>
+    **B.** Up-front capital expense becomes a pay-as-you-go operating expense.
 
 ---
 
@@ -130,10 +123,9 @@ Aim for **8 out of 10** or better.
 - C) Edge locations
 - D) IAM users
 
-<details><summary>Show answer</summary>
+??? success "Show answer"
 
-**C) Edge locations.** They cache content close to users.
-</details>
+    **C) Edge locations.** They cache content close to users.
 
 ---
 
@@ -146,12 +138,11 @@ Answer these **out loud**, as if an interviewer asked you. Write your answers in
 3. "What's the first thing you do after creating a new AWS account?"
 4. "How would you design an application to stay up if a data center fails?"
 
-<details><summary>Show what a strong answer to #3 sounds like</summary>
+??? success "Show what a strong answer to #3 sounds like"
 
-> "First I secure the root user: strong password and MFA, and I never create access keys for it. Then I create an admin identity for daily work, ideally through IAM Identity Center or at least an IAM user in an admin group with MFA. Then I set up AWS Budgets alerts so unexpected spend is caught immediately. In a company setting I'd also turn on CloudTrail for auditing, but that's the minimum baseline."
+    > "First I secure the root user: strong password and MFA, and I never create access keys for it. Then I create an admin identity for daily work, ideally through IAM Identity Center or at least an IAM user in an admin group with MFA. Then I set up AWS Budgets alerts so unexpected spend is caught immediately. In a company setting I'd also turn on CloudTrail for auditing, but that's the minimum baseline."
 
-Notice it's **specific**, **ordered**, and mentions **why**. That's what interviewers want.
-</details>
+    Notice it's **specific**, **ordered**, and mentions **why**. That's what interviewers want.
 
 ---
 

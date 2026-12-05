@@ -1,6 +1,8 @@
 # Lesson 1: What Cloud Computing Really Is
 
-> ⏱ 60 minutes · 📖 Reading · Day 1
+!!! info ""
+
+    60 minutes · 📖 Reading · Day 1
 
 ---
 
@@ -31,7 +33,9 @@ Now imagine the same goal today:
 
 ## 2. The definition (worth memorizing)
 
-> **Cloud computing is the on-demand delivery of IT resources (compute, storage, databases, networking and more) over the internet, with pay-as-you-go pricing.**
+!!! abstract "Definition (memorize this)"
+
+    **Cloud computing is the on-demand delivery of IT resources (compute, storage, databases, networking and more) over the internet, with pay-as-you-go pricing.**
 
 Break it into pieces:
 
@@ -75,7 +79,9 @@ Focus on **your product**, not on air conditioning, power supplies and broken di
 ### 6️⃣ Go global in minutes
 Deploy your app in Europe, Asia and America the same afternoon.
 
-> 💡 **Interview tip:** If someone asks "Why would a company move to the cloud?", answer with 2–3 of these and a real example. For instance: "An e-commerce site gets 10x traffic during a sale. With the cloud they scale up for that week and scale back down after, instead of buying servers that sit idle all year."
+!!! tip "Interview tip"
+
+    If someone asks "Why would a company move to the cloud?", answer with 2–3 of these and a real example. For instance: "An e-commerce site gets 10x traffic during a sale. With the cloud they scale up for that week and scale back down after, instead of buying servers that sit idle all year."
 
 ---
 
@@ -128,7 +134,9 @@ Finished software you simply use.
 - Examples: **Gmail**, **Zoom**, **Dropbox**, **Microsoft 365**
 - You manage: your account and your data
 
-> 🎯 **Why a DevOps engineer cares:** Your job is often choosing the right level. A team that doesn't want to patch servers? Move them toward PaaS or containers. A legacy app that needs a specific OS setting? IaaS. You'll make these calls every week.
+!!! success "Why a DevOps engineer cares"
+
+    Your job is often choosing the right level. A team that doesn't want to patch servers? Move them toward PaaS or containers. A legacy app that needs a specific OS setting? IaaS. You'll make these calls every week.
 
 ---
 
@@ -148,7 +156,9 @@ Where does the cloud actually live?
 
 Security in AWS is **shared** between AWS and you. This is tested on every AWS exam, so learn this one sentence:
 
-> **AWS is responsible for security *OF* the cloud. You are responsible for security *IN* the cloud.**
+!!! abstract "Remember this one sentence"
+
+    **AWS is responsible for security *OF* the cloud. You are responsible for security *IN* the cloud.**
 
 | AWS handles (OF the cloud) | You handle (IN the cloud) |
 |----------------------------|---------------------------|
@@ -191,4 +201,4 @@ The concepts you learn on AWS (VMs, networks, IAM, containers, CI/CD) transfer t
 
 ---
 
-⬅️ [Back to Day 1](./README.md) · ➡️ **Next:** [02-lesson-aws-global-infrastructure.md](./02-lesson-aws-global-infrastructure.md)
+⬅️ [Back to Day 1](./index.md) · ➡️ **Next:** [02-lesson-aws-global-infrastructure.md](./02-lesson-aws-global-infrastructure.md)

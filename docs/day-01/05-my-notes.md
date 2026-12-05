@@ -1,7 +1,9 @@
 # My Day 1 Notes
 
-> ✍️ Fill this in **in your own words** after finishing the lessons and lab. Then commit it.
-> Writing it yourself is how it sticks.
+!!! note ""
+
+    Fill this in **in your own words** after finishing the lessons and lab. Then commit it.
+    Writing it yourself is how it sticks.
 
 **Date:** 2026-12-05
 **Time spent:**
@@ -38,7 +40,9 @@
 - [ ] Budgets created
 - [ ] Home Region: `__________`
 
-> ⚠️ Do **not** write passwords, account IDs, access keys or MFA codes in this file. This repo is public.
+!!! warning ""
+
+    Do **not** write passwords, account IDs, access keys or MFA codes in this file. This repo is public.
 
 ## 6. Interview answers (from the quiz bonus)
 

@@ -1,6 +1,8 @@
 # Lesson 2: AWS Global Infrastructure
 
-> ⏱ 30 minutes · 📖 Reading · Day 1
+!!! info ""
+
+    30 minutes · 📖 Reading · Day 1
 
 ---
 
@@ -18,7 +20,9 @@ AWS solves all three with three building blocks: **Regions**, **Availability Zon
 
 ## 1. Regions 🌍
 
-> **A Region is a separate geographic area where AWS has a cluster of data centers.**
+!!! abstract "Definition"
+
+    **A Region is a separate geographic area where AWS has a cluster of data centers.**
 
 Examples:
 
@@ -48,13 +52,17 @@ Ask four questions, in this order:
 3. **Service availability.** Does this Region offer the services I need? (New services launch in some Regions first.)
 4. **Price.** Prices differ slightly between Regions.
 
-> 🎓 **For learning:** `us-east-1` (N. Virginia) is a common choice. It's usually among the cheapest and gets new services first. Just stick with **one Region** for all your labs so you always know where your resources are.
+!!! info "For learning"
+
+    `us-east-1` (N. Virginia) is a common choice. It's usually among the cheapest and gets new services first. Just stick with **one Region** for all your labs so you always know where your resources are.
 
 ---
 
 ## 2. Availability Zones (AZs) 🏢🏢🏢
 
-> **An Availability Zone is one or more separate data centers inside a Region, with its own power, cooling and networking.**
+!!! abstract "Definition"
+
+    **An Availability Zone is one or more separate data centers inside a Region, with its own power, cooling and networking.**
 
 Each Region has **at least 3 AZs** (most new Regions launch with 3).
 
@@ -80,7 +88,9 @@ Each Region has **at least 3 AZs** (most new Regions launch with 3).
 
 ### ⭐ The golden rule of high availability
 
-> **Always run production workloads in at least 2 Availability Zones.**
+!!! success "The golden rule"
+
+    **Always run production workloads in at least 2 Availability Zones.**
 
 If you run one server in one AZ and that AZ fails, your app is down. If you run servers in two AZs behind a load balancer, one AZ can fail and your users won't even notice.
 
@@ -90,7 +100,9 @@ You'll build exactly this on **Day 35**: a load balancer in front of servers spr
 
 ## 3. Edge locations ⚡
 
-> **An edge location is a small AWS site, placed in many cities around the world, that caches content close to users.**
+!!! abstract "Definition"
+
+    **An edge location is a small AWS site, placed in many cities around the world, that caches content close to users.**
 
 There are hundreds of edge locations, far more than Regions.
 
@@ -130,7 +142,9 @@ AWS Global Infrastructure
 
 You won't be asked "what is an AZ?" at the Professional level. You'll get scenarios like:
 
-> *"A company's application runs on EC2 in a single Availability Zone. Last month an AZ outage caused 4 hours of downtime. What should a DevOps engineer do to improve availability with the LEAST operational overhead?"*
+!!! question "Exam-style scenario"
+
+    *"A company's application runs on EC2 in a single Availability Zone. Last month an AZ outage caused 4 hours of downtime. What should a DevOps engineer do to improve availability with the LEAST operational overhead?"*
 
 The answer will involve an **Auto Scaling group across multiple AZs behind a load balancer**. Today you learned *why* that's the answer. By Day 35 you'll have built it.
 

@@ -1,7 +1,9 @@
 # Day 1: Welcome to the Cloud
 
-> **Phase 1 · Foundations · Day 1 of 90**
-> Time needed: about 2.5 hours
+!!! info ""
+
+    **Phase 1 · Foundations · Day 1 of 90**
+    Time needed: about 2.5 hours
 
 ---
 

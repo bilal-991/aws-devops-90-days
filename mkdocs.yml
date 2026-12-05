@@ -1,0 +1,92 @@
+site_name: AWS DevOps · 90 Days
+site_description: My 90-day journey from zero to AWS Certified DevOps Engineer – Professional. Daily lessons, hands-on labs and projects.
+site_author: Muhammad Bilal
+site_url: https://bilal-991.github.io/aws-devops-90-days/
+repo_url: https://github.com/bilal-991/aws-devops-90-days
+repo_name: bilal-991/aws-devops-90-days
+edit_uri: edit/main/docs/
+copyright: Built in public by Muhammad Bilal · Day by day, lab by lab.
+
+theme:
+  name: material
+  language: en
+  icon:
+    logo: fontawesome/brands/aws
+    repo: fontawesome/brands/github
+  favicon: assets/favicon.svg
+  font:
+    text: Inter
+    code: JetBrains Mono
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.footer
+    - navigation.indexes
+    - navigation.instant
+    - navigation.instant.progress
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.action.edit
+
+extra_css:
+  - assets/extra.css
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/bilal-991
+      name: GitHub
+
+markdown_extensions:
+  - abbr
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+nav:
+  - Home: index.md
+  - Roadmap: roadmap.md
+  - "Phase 1 · Foundations":
+      - "Day 1 · Welcome to the Cloud":
+          - day-01/index.md
+          - "Lesson 1 · Cloud computing": day-01/01-lesson-cloud-computing.md
+          - "Lesson 2 · Global infrastructure": day-01/02-lesson-aws-global-infrastructure.md
+          - "Lab · Secure your AWS account": day-01/03-lab-secure-aws-account.md
+          - "Quiz": day-01/04-quiz.md
+          - "My notes": day-01/05-my-notes.md
